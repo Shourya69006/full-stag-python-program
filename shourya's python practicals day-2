@@ -1,0 +1,196 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "cd510c6e-c3f9-4bad-9600-3c97b599cf4d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['apple', 'banana', 'mango', 'orange']\n"
+     ]
+    }
+   ],
+   "source": [
+    "fruits = [\"apple\",\"banana\",\"mango\"]\n",
+    "fruits.append(\"orange\")\n",
+    "print(fruits) # ['apple','banana','mango']"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2d10506b-8f7f-475f-b24f-69c2f2f8c92f",
+   "metadata": {},
+   "source": [
+    "name = [\"shourya\",\"maya\",\"ananya\"]\n",
+    "name.append(\"shourya\")\n",
+    "print(name) # ['shourya','maya','ananya']"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "203c7b15-47a7-4e8d-a975-724b1ec8858a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['shourya', 'maya', 'ananya', 'sujan']\n"
+     ]
+    }
+   ],
+   "source": [
+    "name = [\"shourya\",\"maya\",\"ananya\"]\n",
+    "name.append(\"sujan\")\n",
+    "print(name) # ['shourya','maya','ananya']"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "ddb94a27-d5e8-427f-86e7-be0619ec715e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "['apple', 'mango', 'orange', 'orange']\n"
+     ]
+    }
+   ],
+   "source": [
+    "fruit = [\"apple\",\"banana\",\"orange\"]\n",
+    "fruits.append(\"orange\")\n",
+    "fruits.remove(\"banana\")\n",
+    "fruits.sort()\n",
+    "print(fruits) #['apple','banana','mango','orange']"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "f6c8b6f0-2186-45bc-84d0-c86011803c2d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "red\n"
+     ]
+    }
+   ],
+   "source": [
+    "colors = (\"red\",\"green\",\"blue\")\n",
+    "print(colors[0]) #red\n",
+    "#colors[1] = \"yellow\""
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "9c04ba25-516e-4b8b-bb15-c82484aa50ab",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "{1, 2, 3, 4, 5}\n"
+     ]
+    }
+   ],
+   "source": [
+    "numbers = {1,2,3,3,4}\n",
+    "numbers.add(5)\n",
+    "print(numbers)  #{1'2'3'4'5}"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "389cf728-61cd-4bb2-8a94-dc15df5e06b7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "shourya\n",
+      "{'name': 'shourya', 'age': 19, 'cource': 'python full stack'}\n"
+     ]
+    }
+   ],
+   "source": [
+    "student = {\"name\":\"shourya\",\"age\":18,\"cource\":\"python full stack\"}\n",
+    "print(student[\"name\"])#shourya\n",
+    "student[\"age\"]=19 #update\n",
+    "print(student)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 24,
+   "id": "8bfb33d8-dc16-4656-8f25-cbf149516e10",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "NameError",
+     "evalue": "name 'students' is not defined",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[1;31m---------------------------------------------------------------------------\u001b[0m",
+      "\u001b[1;31mNameError\u001b[0m                                 Traceback (most recent call last)",
+      "Cell \u001b[1;32mIn[24], line 5\u001b[0m\n\u001b[0;32m      1\u001b[0m student \u001b[38;5;241m=\u001b[39m {\n\u001b[0;32m      2\u001b[0m     \u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mname\u001b[39m\u001b[38;5;124m\"\u001b[39m:\u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mshourya\u001b[39m\u001b[38;5;124m\"\u001b[39m,\n\u001b[0;32m      3\u001b[0m     \u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mage\u001b[39m\u001b[38;5;124m\"\u001b[39m:\u001b[38;5;241m18\u001b[39m,\n\u001b[0;32m      4\u001b[0m \u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mcource\u001b[39m\u001b[38;5;124m\"\u001b[39m: \u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mpythom full stack\u001b[39m\u001b[38;5;124m\"\u001b[39m}\n\u001b[1;32m----> 5\u001b[0m \u001b[38;5;28mprint\u001b[39m(students[\u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mname\u001b[39m\u001b[38;5;124m\"\u001b[39m])\u001b[38;5;66;03m#shourya\u001b[39;00m\n\u001b[0;32m      6\u001b[0m students[\u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mage\u001b[39m\u001b[38;5;124m\"\u001b[39m]\u001b[38;5;241m=\u001b[39m\u001b[38;5;241m19\u001b[39m\n\u001b[0;32m      7\u001b[0m students[\u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mname\u001b[39m\u001b[38;5;124m\"\u001b[39m]\u001b[38;5;241m=\u001b[39m \u001b[38;5;124m\"\u001b[39m\u001b[38;5;124msujan\u001b[39m\u001b[38;5;124m\"\u001b[39m\n",
+      "\u001b[1;31mNameError\u001b[0m: name 'students' is not defined"
+     ]
+    }
+   ],
+   "source": [
+    "student = {\n",
+    "    \"name\":\"shourya\",\n",
+    "    \"age\":18,\n",
+    "\"cource\": \"pythom full stack\"}\n",
+    "print(students[\"name\"])#shourya\n",
+    "students[\"age\"]=19\n",
+    "students[\"name\"]= \"sujan\"\n",
+    "print(student)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "4662541c-c535-4140-be7a-42abdfc56628",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

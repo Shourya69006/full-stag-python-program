@@ -1,0 +1,270 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "0a8bdf5d-e3c6-41b6-8578-79afd810bac6",
+   "metadata": {},
+   "source": [
+    "# name = \"shourya\"\n",
+    "age  = 18\n",
+    "gpa = 8.9\n",
+    "is_student = True\n",
+    "print (name,age,gpa,is_student)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "09c85b52-3b93-4146-a28e-cdf5ebd55d38",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "<class 'int'> <class 'float'> <class 'str'> <class 'bool'>\n"
+     ]
+    }
+   ],
+   "source": [
+    "x = 10\n",
+    "y = 3.14\n",
+    "z = \"python\"\n",
+    "flag = False \n",
+    "print(type(x), type(y), type(z), type(flag))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "8d9e5c72-da29-47ec-bcf9-901e680df918",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "shourya avinash college of commerce jawa\n"
+     ]
+    }
+   ],
+   "source": [
+    "name = \"shourya\"\n",
+    "college = \"avinash college of commerce\"\n",
+    "favourite_programming_language = \"jawa\"\n",
+    "print(name,college,favourite_programming_language)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "394bfc01-e4f4-48ed-bf59-d9826d0d1e41",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "2006 2025 19\n"
+     ]
+    }
+   ],
+   "source": [
+    "birth_year = 2006\n",
+    "current_year = 2025\n",
+    "current_year-birth_year \n",
+    "print(birth_year,current_year,current_year-birth_year)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "38c4d692-7fec-4894-b857-c48fbcc913c1",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "rockstar 2011 8.9\n"
+     ]
+    }
+   ],
+   "source": [
+    "movie_name = \"rockstar\"\n",
+    "release_year = 2011\n",
+    "rating = 8.9\n",
+    "print(movie_name,release_year,rating)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 20,
+   "id": "c9e59d92-7f99-4660-bdd2-93bb6aec64f5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "addition: 19\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 15\n",
+    "b = 4\n",
+    "print(\"addition:\",a + b)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "9c592aca-9e37-4d23-b67d-1fd85e5ae791",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "division: 3.75\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 15\n",
+    "b = 4\n",
+    "print(\"division:\", a/b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 23,
+   "id": "9c17dce4-6e0b-4937-a739-4f7a38e91193",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "floor division: 3.75\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 15\n",
+    "b = 4\n",
+    "print(\"floor division:\", a/b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 24,
+   "id": "d08da5f1-8ca7-44ba-acab-6035945bac16",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "power: 50625\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 15\n",
+    "b = 4\n",
+    "print(\"power:\", a**b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "5b1b10ad-27bc-409f-94fc-f3845289a543",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "False\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 10\n",
+    "b = 20\n",
+    "print(a>b) # false\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 26,
+   "id": "192518a3-7700-4a80-8d75-3a03fe978a04",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "True\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 10\n",
+    "b = 20\n",
+    "print(a==10) # true"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 27,
+   "id": "156971bc-2c21-40eb-8a46-4851d863d533",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "True\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 10\n",
+    "b = 20\n",
+    "print((a<b) and (b==20)) # true"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "93ec7d6e-98a9-4a27-8021-9b061e735d92",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
